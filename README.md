@@ -19,8 +19,8 @@ the upload really is an ultrasound scan.
 <br>
 [![Test accuracy](https://img.shields.io/badge/test%20accuracy-97.5%25-2ea44f)](#-model-performance)
 [![ROC AUC](https://img.shields.io/badge/ROC%20AUC-0.997-2ea44f)](#-model-performance)
-[![License: MIT](https://img.shields.io/github/license/devbera03/PCOSense?color=blue)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/devbera03/PCOSense)](https://github.com/devbera03/PCOSense/commits/main)
+[![License: MIT](https://img.shields.io/github/license/yoursane/PCOSense?color=blue)](LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/yoursane/PCOSense)](https://github.com/yoursane/PCOSense/commits/main)
 
 [Features](#-features) •
 [Screenshots](#-screenshots) •
@@ -128,7 +128,7 @@ Details: [`training/ultrasound_check_results.txt`](training/ultrasound_check_res
 ### Windows (one click)
 
 ```bash
-git clone https://github.com/devbera03/PCOSense.git
+git clone https://github.com/yoursane/PCOSense.git
 cd PCOSense
 run.bat
 ```
@@ -139,7 +139,7 @@ minutes. Later runs start in seconds. Then open **http://127.0.0.1:5000**.
 ### Any OS (manual)
 
 ```bash
-git clone https://github.com/devbera03/PCOSense.git
+git clone https://github.com/yoursane/PCOSense.git
 cd PCOSense
 python3.11 -m venv venv           # Windows: py -3.11 -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
